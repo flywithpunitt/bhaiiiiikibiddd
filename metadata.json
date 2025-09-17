@@ -1,0 +1,5 @@
+{
+  "name": "AI Bid Writer",
+  "description": "An application that uses AI to generate professional, concise, and persuasive bids for client projects, automatically including your portfolio.",
+  "requestFramePermissions": []
+}
